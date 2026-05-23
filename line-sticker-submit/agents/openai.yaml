@@ -1,0 +1,4 @@
+interface:
+  display_name: "LINEスタンプ申請"
+  short_description: "完成済みLINEスタンプZIPをCreators Marketへ高速申請する"
+  default_prompt: "$line-sticker-submit を使って、完成済みのLINEスタンプZIPをLINE Creators Marketへアップロードし、低トークンで審査リクエストまで進めてください。"

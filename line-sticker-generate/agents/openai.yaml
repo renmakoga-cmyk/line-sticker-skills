@@ -1,0 +1,4 @@
+interface:
+  display_name: "LINEスタンプ素材作成"
+  short_description: "写真から似顔絵風LINEスタンプ素材とZIPを作成する"
+  default_prompt: "$line-sticker-generate を使って、提供写真から似顔絵風LINEスタンプ素材を作成し、PNG/ZIPとプレビューを検証してください。"

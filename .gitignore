@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+node_modules/
+
+# 個人の生成物は絶対にコミットしない
+tmp/
+output/
+*.zip
+*.png
+*.jpg
+*.jpeg
+metadata.txt
